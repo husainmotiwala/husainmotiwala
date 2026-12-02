@@ -9,7 +9,7 @@ I bring 15 years in product and technology across retail media, product discover
 ## Featured projects
 
 - **[AdPilot](https://husain-motiwala-product-portfolio.husain-im13.chatgpt.site/adpilot/):** A campaign copilot that screens performance across campaigns and previews evidence-backed budget changes for human approval. A prototype using synthetic data, not connected to a live ad account.
-- **[Intent-Aware Product Discovery](https://husain-motiwala-product-portfolio.husain-im13.chatgpt.site/#discovery-title):** A shopping prototype that turns natural-language requests into hard requirements and preferences, then explains its shortlist. Evaluated ranking and constraint adherence against a keyword baseline.
+- **[Intent-Aware Product Discovery](https://husain-motiwala-product-portfolio.husain-im13.chatgpt.site/#discovery-title):** A shopping prototype that turns natural-language requests into hard requirements and preferences, then explains its shortlist. Evaluated ranking and constraint adherence against a keyword baseline. [Project repository](https://github.com/husainmotiwala/intent-aware-product-discovery) · [Commit history](https://github.com/husainmotiwala/intent-aware-product-discovery/commits/main/)
 
 ## Latest updates
 
