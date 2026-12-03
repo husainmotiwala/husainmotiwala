@@ -1,6 +1,6 @@
 # Husain Motiwala
 
-**Product Manager building AI tools for advertising and commerce.**
+**Product Manager building AI tools for advertising,commerce and beyond.**
 
 I bring 15 years in product and technology across retail media, product discovery, go-to-market, and experimentation. My current projects explore where AI helps people make better decisions and where it should stop and ask.
 
